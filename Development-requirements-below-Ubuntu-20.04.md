@@ -16,3 +16,21 @@ also you will need zlib and curl
 sudo apt install zlib1g-dev
 sudo apt install libcurl4-openssl-dev
 ```
+alternative way to install gcc-9 
+```
+update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-9 \
+                    15 \
+                    --slave   /usr/bin/cc cc /usr/bin/gcc-9 \
+                    --slave   /usr/bin/c++ c++ /usr/bin/g++-9 \
+                    --slave   /usr/bin/g++ g++ /usr/bin/g++-9 \
+                    --slave   /usr/bin/gcov gcov /usr/bin/gcov-9 \
+                    --slave   /usr/bin/gcov-dump gcov-dump /usr/bin/gcov-dump-9 \
+                    --slave   /usr/bin/gcov-tool gcov-tool /usr/bin/gcov-tool-9 \
+                    --slave   /usr/bin/gcc-ar gcc-ar /usr/bin/gcc-ar-9 \
+                    --slave   /usr/bin/gcc-nm gcc-nm /usr/bin/gcc-nm-9 \
+                    --slave   /usr/bin/gcc-ranlib gcc-ranlib /usr/bin/gcc-ranlib-9
+```
+and switch gcc version later via 
+```
+update-alternatives --config gcc
+```
