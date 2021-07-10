@@ -16,7 +16,7 @@ also you will need zlib and curl
 sudo apt install zlib1g-dev
 sudo apt install libcurl4-openssl-dev
 ```
-alternative way to install gcc-9 
+alternative way to configure alternative gcc-9 
 ```
 update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-9 \
                     15 \
