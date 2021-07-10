@@ -11,3 +11,6 @@ sudo apt-add-repository 'deb https://apt.kitware.com/ubuntu/ bionic main'
 sudo apt update
 sudo apt install cmake
 ```
+also you will need zlib and curl
+sudo apt install zlib1g-dev
+sudo apt install libcurl4-openssl-dev
